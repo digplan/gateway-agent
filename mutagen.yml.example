@@ -1,0 +1,32 @@
+# mutagen.yml - Repository Synchronization Config
+# Bidirectional file sync between two machines via Mutagen.
+#
+# To start syncing: mutagen project start
+# To check status:  mutagen project list
+# To pause:         mutagen project pause
+# To stop:          mutagen project terminate
+#
+# Edit the alpha/beta paths below to match your local directories
+# and remote machine alias.
+
+sync:
+  defaults:
+    mode: two-way-safe
+    ignore:
+      vcs: false  # keep .git tracking in sync
+      paths:
+        - "node_modules"
+        - ".venv"
+        - "venv"
+        - "__pycache__"
+        - "*.pyc"
+        - ".DS_Store"
+        - ".git/index.lock"
+        - "*.log"
+        - ".idea"
+        - ".vscode"
+
+  # Example sync session — edit paths to match your setup:
+  # my-project:
+  #   alpha: "/Users/yourname/my-project"
+  #   beta: "remote-host:/Users/yourname/my-project"

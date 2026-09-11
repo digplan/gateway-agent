@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.gateway-agent</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string><!-- EDIT: absolute path to gateway.sh --></string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string><!-- EDIT: absolute path to gateway-agent directory --></string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string><!-- EDIT: absolute path to launchd.log --></string>
+    <key>StandardErrorPath</key>
+    <string><!-- EDIT: absolute path to launchd-error.log --></string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>DISCORD_BOT_TOKEN</key>
+        <string>YOUR_DISCORD_BOT_TOKEN_HERE</string>
+        <key>DISCORD_CHANNEL_ID</key>
+        <string>YOUR_DISCORD_CHANNEL_ID_HERE</string>
+        <key>DISCORD_WEBHOOK_URL</key>
+        <string>YOUR_DISCORD_WEBHOOK_URL_HERE</string>
+    </dict>
+</dict>
+</plist>

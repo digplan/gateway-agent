@@ -1,0 +1,33 @@
+# Logs
+*.log
+scheduler.log
+launchd.log
+launchd-error.log
+
+# Runtime state
+imessage_state.json
+usage_state.json
+schedules.json
+message.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Mutagen — local config has machine-specific paths; use mutagen.yml.example
+mutagen.yml
+mutagen.yml.lock
+
+# Codebase snapshots
+codedb.snapshot
+
+# LaunchAgent plist contains secrets — use the .example template
+com.chris.gateway-agent.plist
